@@ -1,6 +1,6 @@
 # MovieFlix Notification System
 
-**Student Name:** Abdallah Alabra  
+**Student Name:** Abdallah Issa Alabra  
 **Student ID:** 202411638
 
 ## Design Pattern Used
